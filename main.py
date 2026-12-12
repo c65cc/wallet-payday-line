@@ -5,6 +5,8 @@
 # names the purchase ($180 sneakers bought "on sale"), the exact
 # remainder ($4.17), the maxed transit card, and rent leaving Friday.
 # The closer gives rent a landlord's confidence, which is the joke.
+# Revision after running it: kept the line at 136 characters, well
+# under the 200 cap, so every specific detail stays readable.
 
 import os
 
